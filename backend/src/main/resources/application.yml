@@ -1,0 +1,19 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: devpulse-api
+  datasource:
+    url: ${DATABASE_URL:jdbc:h2:mem:devpulse;DB_CLOSE_DELAY=-1}
+    username: ${DATABASE_USER:sa}
+    password: ${DATABASE_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+openai:
+  api-key: ${OPENAI_API_KEY:}
+  model: ${OPENAI_MODEL:gpt-4o-mini}
